@@ -1,0 +1,58 @@
+[
+  {
+    "id": "1783032635526",
+    "fecha": "2026-07-02",
+    "productos": [
+      {
+        "id": 1783032123449,
+        "name": "Yogurt",
+        "qty": 7,
+        "price": 15.0,
+        "descuento_aplicado": 0.0
+      }
+    ],
+    "total": 105.0
+  },
+  {
+    "id": "1783903026035",
+    "fecha": "2026-07-12",
+    "productos": [
+      {
+        "id": 1783900628037,
+        "name": "Cerveza pilsen",
+        "qty": 1,
+        "price": 6.0,
+        "descuento_aplicado": 0.0
+      }
+    ],
+    "total": 6.0
+  },
+  {
+    "id": "1783903036142",
+    "fecha": "2026-07-12",
+    "productos": [
+      {
+        "id": 1783805860039,
+        "name": "Ajinomen",
+        "qty": 2,
+        "price": 2.0,
+        "descuento_aplicado": 0.0
+      }
+    ],
+    "total": 4.0
+  },
+  {
+    "id": "1783913135270",
+    "fecha": "2026-07-12",
+    "productos": [
+      {
+        "id": 1783352971250,
+        "name": "chisito",
+        "qty": 3,
+        "price": 1.0,
+        "descuento_aplicado": 0.0
+      }
+    ],
+    "total": 3.0
+  }
+]

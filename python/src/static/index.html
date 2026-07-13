@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html class="light" lang="es">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Abarrotes Eleuterio - Sistema de Gestión</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="css/style.css">
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-container-low": "#f0f4f8",
+                        "on-secondary-fixed": "#001e2e",
+                        "on-primary-fixed-variant": "#004f56",
+                        "surface-bright": "#f6fafe",
+                        "secondary-fixed-dim": "#98cdf2",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed-variant": "#92001c",
+                        "surface": "#f6fafe",
+                        "error": "#ba1a1a",
+                        "on-tertiary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "secondary-container": "#a3d8fe",
+                        "surface-container-highest": "#dfe3e7",
+                        "surface-tint": "#006972",
+                        "on-surface-variant": "#3e494a",
+                        "on-background": "#171c1f",
+                        "on-primary-container": "#9becf7",
+                        "on-surface": "#171c1f",
+                        "background": "#f6fafe",
+                        "primary": "#00535b",
+                        "inverse-surface": "#2c3134",
+                        "on-error": "#ffffff",
+                        "surface-container": "#eaeef2",
+                        "tertiary-fixed-dim": "#ffb3b1",
+                        "primary-fixed": "#9ff0fb",
+                        "on-tertiary-container": "#ffd5d3",
+                        "surface-container-high": "#e4e9ed",
+                        "surface-variant": "#dfe3e7",
+                        "secondary-fixed": "#c7e7ff",
+                        "tertiary-fixed": "#ffdad8",
+                        "on-secondary-container": "#255f80",
+                        "inverse-on-surface": "#edf1f5",
+                        "tertiary": "#9a001e",
+                        "on-error-container": "#93000a",
+                        "surface-dim": "#d6dade",
+                        "on-primary-fixed": "#001f23",
+                        "outline-variant": "#bec8ca",
+                        "outline": "#6f797a",
+                        "secondary": "#2b6485",
+                        "primary-container": "#006d77",
+                        "primary-fixed-dim": "#82d3de",
+                        "on-secondary": "#ffffff",
+                        "inverse-primary": "#82d3de",
+                        "tertiary-container": "#c11a2f",
+                        "on-tertiary-fixed": "#410007",
+                        "on-secondary-fixed-variant": "#064c6b"
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.25rem",
+                        lg: "0.5rem",
+                        xl: "1.5rem",
+                        full: "9999px"
+                    },
+                    fontFamily: {
+                        headline: ["Manrope"],
+                        body: ["Inter"],
+                        label: ["Inter"]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-surface text-on-surface min-h-screen overflow-x-hidden">
+
+    <!-- ==================== VISTA LOGIN (Acceso Privado Administrador) ==================== -->
+    <section id="view-login" class="bg-surface-bright text-on-surface min-h-screen flex items-center justify-center p-6 w-full">
+        <div class="fixed inset-0 overflow-hidden -z-10">
+            <div class="absolute -top-[10%] -left-[10%] w-[40%] h-[40%] bg-primary-fixed/30 rounded-full blur-[120px]"></div>
+            <div class="absolute top-[60%] -right-[5%] w-[30%] h-[30%] bg-secondary-container/20 rounded-full blur-[100px]"></div>
+        </div>
+        <main class="w-full max-w-[1100px] grid grid-cols-1 md:grid-cols-2 bg-surface-container-lowest rounded-xl overflow-hidden shadow-2xl shadow-on-background/5 border border-outline-variant/10">
+            <!-- Izquierda Visual -->
+            <section class="hidden md:flex flex-col justify-between p-12 tonal-gradient text-white relative overflow-hidden">
+                <div class="relative z-10">
+                    <div class="flex items-center gap-3 mb-12">
+                        <span class="material-symbols-outlined text-4xl">storefront</span>
+                        <span class="font-headline font-extrabold text-2xl tracking-tight">Abarrotes Eleuterio</span>
+                    </div>
+                    <h1 class="font-headline font-bold text-4xl leading-tight mb-6">
+                        Diseño Multilenguaje <br/> Lógico, Funcional e Integrado.
+                    </h1>
+                    <p class="text-on-primary-container/80 text-lg max-w-md font-medium leading-relaxed">
+                        Control inteligente del inventario comercial con monitoreo predictivo y análisis funcional.
+                    </p>
+                </div>
+            </section>
+            <!-- Derecha Login Form -->
+            <section class="flex flex-col justify-center p-8 md:p-16 bg-surface-container-lowest">
+                <div class="max-w-md w-full mx-auto">
+                    <div class="md:hidden flex items-center gap-2 mb-10 text-primary">
+                        <span class="material-symbols-outlined text-3xl">storefront</span>
+                        <span class="font-headline font-bold text-xl">Abarrotes Eleuterio</span>
+                    </div>
+                    <div class="mb-10">
+                        <h2 class="font-headline font-extrabold text-3xl text-on-surface mb-2">Bienvenido, Don Eleuterio</h2>
+                        <p class="text-on-surface-variant font-medium">Ingresa tus credenciales del panel privado.</p>
+                    </div>
+                    <form id="form-login" class="space-y-6">
+                        <div class="space-y-2">
+                            <label class="block text-sm font-semibold text-on-surface-variant ml-1">Correo Electrónico</label>
+                            <div class="relative group">
+                                <div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-outline group-focus-within:text-primary transition-colors">
+                                    <span class="material-symbols-outlined text-[20px]">mail</span>
+                                </div>
+                                <input id="login-email" class="block w-full pl-11 pr-4 py-4 bg-surface-container-low border-0 rounded-xl text-on-surface focus:ring-2 focus:ring-primary/20 focus:bg-white transition-all placeholder:text-outline/50 font-medium" placeholder="ejemplo@eleuterio.com" required type="email" value="admin@eleuterio.com"/>
+                            </div>
+                        </div>
+                        <div class="space-y-2">
+                            <div class="flex justify-between items-center px-1">
+                                <label class="block text-sm font-semibold text-on-surface-variant">Contraseña</label>
+                                <a class="text-xs font-bold text-primary hover:text-primary-container transition-colors" href="#">¿Olvidó su contraseña?</a>
+                            </div>
+                            <div class="relative group">
+                                <div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-outline group-focus-within:text-primary transition-colors">
+                                    <span class="material-symbols-outlined text-[20px]">lock</span>
+                                </div>
+                                <input id="login-password" class="block w-full pl-11 pr-12 py-4 bg-surface-container-low border-0 rounded-xl text-on-surface focus:ring-2 focus:ring-primary/20 focus:bg-white transition-all placeholder:text-outline/50 font-medium" placeholder="••••••••" required type="password" value="admin123"/>
+                            </div>
+                        </div>
+                        <div id="login-error-message" class="text-error text-xs font-bold hidden"></div>
+                        <button class="w-full tonal-gradient text-white font-headline font-bold py-4 rounded-full shadow-lg shadow-primary/20 hover:shadow-primary/40 active:scale-[0.98] transition-all flex items-center justify-center gap-2 group" type="submit">
+                            Acceder al Panel
+                            <span class="material-symbols-outlined text-[20px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                        </button>
+                    </form>
+                    <footer class="mt-12 pt-8 border-t border-outline-variant/10 text-center">
+                        <p class="text-xs text-on-surface-variant font-medium">Portal de Acceso Privado Reservado</p>
+                    </footer>
+                </div>
+            </section>
+        </main>
+    </section>
+
+    <!-- ==================== VISTA PRINCIPAL DE LA APP ==================== -->
+    <section id="view-main-app" class="hidden min-h-screen flex w-full">
+        <!-- Sidebar -->
+        <aside class="h-screen w-64 fixed left-0 top-0 glass-sidebar flex flex-col py-6 border-r border-slate-100/10 shadow-[0_12px_40px_rgba(23,28,31,0.06)] z-30">
+            <div class="px-6 mb-8 mt-2">
+                <div class="flex items-center gap-3 bg-surface-container-low p-2 rounded-xl">
+                    <img class="w-10 h-10 rounded-full object-cover bg-primary-fixed" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZB_p9ymjTUA-GfVMF4BOp4jMoF4tzoqmwoyPS3ozws3OcMsRBEkn9cxFAEdMXhs2UxhEZho31zlMf08lVZYO96-DlCz6ZDueY3RaA2lTVce6aQwGgFqn9J5XZuqjvaDDDjZmPy7ALTWZm9yDAJFJ8LmE4-i1JjeJEutcx69SM7kg8JbmmdBI9GNPyBdlsMn_2r19HxYk3cL904VsMQRFjFeLzf4Zd6L8_UbFgtuL2y7YpE33Gz5wVPSsRqqKZluZquGwGRoGcGzJd"/>
+                    <div>
+                        <h2 class="font-headline font-bold text-teal-800 text-sm leading-tight">Don Eleuterio</h2>
+                        <p class="text-[0.6875rem] text-slate-500 font-medium">Administrador</p>
+                    </div>
+                </div>
+            </div>
+            
+            <nav class="flex-1 space-y-1">
+                <a href="javascript:switchAppView('dashboard')" data-target="dashboard" class="sidebar-link active-link py-3 px-6 flex items-center gap-3 font-medium text-sm transition-all">
+                    <span class="material-symbols-outlined">dashboard</span> Panel de Control
+                </a>
+                <a href="javascript:switchAppView('inventario')" data-target="inventario" class="sidebar-link text-slate-600 py-3 px-6 flex items-center gap-3 font-medium text-sm hover:bg-teal-50/50 transition-all">
+                    <span class="material-symbols-outlined">inventory_2</span> Inventario
+                </a>
+                <a href="javascript:switchAppView('ventas')" data-target="ventas" class="sidebar-link text-slate-600 py-3 px-6 flex items-center gap-3 font-medium text-sm hover:bg-teal-50/50 transition-all">
+                    <span class="material-symbols-outlined">payments</span> Ventas (Caja)
+                </a>
+                <a href="javascript:switchAppView('reportes')" data-target="reportes" class="sidebar-link text-slate-600 py-3 px-6 flex items-center gap-3 font-medium text-sm hover:bg-teal-50/50 transition-all">
+                    <span class="material-symbols-outlined">analytics</span> Reportes
+                </a>
+                <a href="javascript:switchAppView('proveedores')" data-target="proveedores" class="sidebar-link text-slate-600 py-3 px-6 flex items-center gap-3 font-medium text-sm hover:bg-teal-50/50 transition-all">
+                    <span class="material-symbols-outlined">local_shipping</span> Proveedores
+                </a>
+            </nav>
+            <div class="px-6 mt-auto space-y-4">
+                <div class="pt-4 border-t border-slate-100">
+                    <a href="javascript:logout()" class="text-slate-600 py-3 flex items-center gap-3 font-medium text-sm hover:text-error transition-colors">
+                        <span class="material-symbols-outlined">logout</span> Cerrar Sesión
+                    </a>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="ml-64 flex-1 flex flex-col min-h-screen relative overflow-hidden bg-background">
+            
+            <!-- TopNavBar -->
+            <header class="w-full h-16 sticky top-0 z-20 bg-slate-50/80 backdrop-blur-md flex justify-between items-center px-8 border-b border-slate-200/10">
+                <div class="flex items-center gap-8">
+                    <h1 class="text-xl font-extrabold text-teal-900 tracking-tight font-headline">Abarrotes Eleuterio</h1>
+                    <div id="top-search-bar" class="relative hidden md:block">
+                        <span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-sm">search</span>
+                        <input id="search-input" class="bg-surface-container-low border-none rounded-full pl-10 pr-4 py-2 text-sm w-72 focus:ring-2 focus:ring-primary/20 transition-all" placeholder="Búsqueda en tiempo real..." type="text"/>
+                    </div>
+                </div>
+                <div class="flex items-center gap-4">
+                    <button onclick="openModal('modal-notifications')" class="p-2 text-slate-500 hover:bg-slate-200/50 rounded-full transition-colors relative">
+                        <span class="material-symbols-outlined">notifications</span>
+                        <span id="notification-badge" class="absolute top-2 right-2 w-2 h-2 bg-tertiary rounded-full hidden"></span>
+                    </button>
+                </div>
+            </header>
+
+            <!-- CONTENIDO DE LAS VISTAS -->
+
+            <!-- ==== DASHBOARD ==== -->
+            <div id="app-dashboard" class="p-8 w-full overflow-y-auto custom-scrollbar">
+                <div class="max-w-6xl mx-auto space-y-8">
+                    <section class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <!-- Ventas del Día -->
+                        <div class="bg-surface-container-lowest rounded-xl p-8 flex flex-col justify-between shadow-[0_12px_40px_rgba(23,28,31,0.06)] relative overflow-hidden group">
+                            <div class="relative z-10">
+                                <span class="text-xs text-slate-500 uppercase tracking-widest font-bold">Resumen de Ventas</span>
+                                <h2 class="text-4xl font-extrabold font-headline text-teal-900 mt-2 mb-6">Monto Total de Ventas</h2>
+                                <div class="flex items-baseline gap-1">
+                                    <span class="text-2xl font-bold text-primary">S/.</span>
+                                    <span id="dashboard-ventas-dia" class="text-6xl font-black text-primary tracking-tighter font-headline">0.00</span>
+                                </div>
+                            </div>
+                            <div class="mt-12 flex justify-end relative z-10">
+                                <button onclick="switchAppView('reportes')" class="bg-surface-container-low text-on-surface-variant px-6 py-3 rounded-full text-sm font-semibold hover:bg-surface-variant transition-colors flex items-center gap-2">
+                                    Ver Reportes
+                                </button>
+                            </div>
+                            <div class="absolute -right-8 -top-8 w-32 h-32 bg-primary/5 rounded-full blur-3xl group-hover:bg-primary/10 transition-all duration-700"></div>
+                        </div>
+                        <!-- Alertas de Stock Crítico -->
+                        <div class="bg-surface-container-lowest rounded-xl p-8 flex flex-col justify-between shadow-[0_12px_40px_rgba(23,28,31,0.06)] border-l-8 border-tertiary">
+                            <div>
+                                <span class="text-xs text-tertiary uppercase tracking-widest font-bold">Alertas Inteligentes</span>
+                                <h2 class="text-3xl font-extrabold text-on-surface mt-2 font-headline">Productos Bajo Stock</h2>
+                            </div>
+                            <div class="mt-8 flex items-center gap-6">
+                                <div class="bg-tertiary-container/10 p-6 rounded-full">
+                                    <span class="material-symbols-outlined text-5xl text-tertiary" style="font-variation-settings: 'FILL' 1;">inventory</span>
+                                </div>
+                                <div>
+                                    <span id="dashboard-stock-critico" class="text-7xl font-black text-on-surface font-headline">0</span>
+                                    <p class="text-slate-500 font-medium">Unidades por reponer</p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    
+                    <!-- Accesos Rápidos -->
+                    <section class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <button onclick="switchAppView('ventas')" class="md:col-span-2 bg-primary text-on-primary rounded-xl p-10 flex items-center justify-between group hover:opacity-95 transition-all shadow-xl active:scale-[0.98]">
+                            <div class="text-left">
+                                <h3 class="text-3xl font-extrabold mb-2 font-headline">Nueva Venta (Caja)</h3>
+                                <p class="text-primary-fixed/80 text-lg">Registrar cobros con descuentos automáticos</p>
+                            </div>
+                            <div class="bg-on-primary-container/20 p-6 rounded-full group-hover:scale-110 transition-transform">
+                                <span class="material-symbols-outlined text-5xl">add_shopping_cart</span>
+                            </div>
+                        </button>
+                        <button onclick="openModal('modal-add-product')" class="bg-secondary-container text-on-secondary-container rounded-xl p-8 flex flex-col items-center justify-center gap-4 group hover:bg-secondary transition-all hover:text-white shadow-lg active:scale-[0.98]">
+                            <div class="bg-white/30 p-4 rounded-2xl group-hover:bg-white/20">
+                                <span class="material-symbols-outlined text-4xl">add_box</span>
+                            </div>
+                            <h3 class="text-xl font-bold font-headline">Agregar Producto</h3>
+                        </button>
+                    </section>
+                </div>
+            </div>
+
+            <!-- ==== INVENTARIO ==== -->
+            <div id="app-inventario" class="p-8 w-full hidden overflow-y-auto custom-scrollbar">
+                <div class="max-w-7xl mx-auto">
+                    <div class="flex items-end justify-between mb-8">
+                        <div>
+                            <h2 class="text-3xl font-headline font-extrabold text-on-surface tracking-tight">Inventario de Productos</h2>
+                            <p class="text-on-surface-variant mt-1 text-sm">Semáforo de stock y alertas de vencimiento inteligentes para la gestión de inventario.</p>
+                        </div>
+                        <button onclick="openModal('modal-add-product')" class="bg-primary text-on-primary px-8 py-3 rounded-full font-bold flex items-center gap-2 hover:bg-primary-container transition-all shadow-lg shadow-primary/10">
+                            <span class="material-symbols-outlined text-lg">add</span>
+                            Añadir Nuevo Producto
+                        </button>
+                    </div>
+                    
+                    <!-- Tarjetas de Métricas de Inventario -->
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+                        <div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm border-l-4 border-primary">
+                            <span class="text-xs font-bold text-on-surface-variant uppercase">Total Productos</span>
+                            <div class="mt-2"><span id="inv-total-productos" class="text-3xl font-extrabold text-primary font-headline">0</span></div>
+                        </div>
+                        <div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm border-l-4 border-secondary">
+                            <span class="text-xs font-bold text-on-surface-variant uppercase">Valor Estimado del Inventario</span>
+                            <div class="mt-2"><span id="inv-valor-total" class="text-3xl font-extrabold text-secondary font-headline">S/. 0.00</span></div>
+                        </div>
+                        <div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm border-l-4 border-tertiary">
+                            <span class="text-xs font-bold text-on-surface-variant uppercase">Artículos Agotados</span>
+                            <div class="mt-2 text-tertiary"><span id="inv-productos-agotados" class="text-3xl font-extrabold font-headline">0</span></div>
+                        </div>
+                    </div>
+                    
+                    <!-- Tabla de Productos -->
+                    <div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden">
+                        <table class="w-full text-left" id="inventory-table">
+                            <thead class="bg-surface-container-low/50">
+                                <tr>
+                                    <th class="px-6 py-4 w-[30%] text-xs font-bold text-on-surface-variant uppercase font-headline">Producto</th>
+                                    <th class="px-6 py-4 w-[15%] text-center text-xs font-bold text-on-surface-variant uppercase font-headline">Categoría</th>
+                                    <th class="px-6 py-4 w-[15%] text-center text-xs font-bold text-on-surface-variant uppercase font-headline">Envase / Tipo</th>
+                                    <th class="px-6 py-4 w-[10%] text-center text-xs font-bold text-on-surface-variant uppercase font-headline">Stock</th>
+                                    <th class="px-6 py-4 w-[15%] text-center text-xs font-bold text-on-surface-variant uppercase font-headline">Vencimiento</th>
+                                    <th class="px-6 py-4 w-[15%] text-center text-xs font-bold text-on-surface-variant uppercase font-headline">Precio (S/.)</th>
+                                    <th class="px-6 py-4 w-[10%] text-center text-xs font-bold text-on-surface-variant uppercase font-headline">Acciones</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-surface-container text-sm">
+                                <!-- Dinámico -->
+                            </tbody>
+                        </table>
+                        <!-- Paginación -->
+                        <div id="inventory-pagination" class="px-6 py-4 flex items-center justify-between border-t border-slate-100 bg-surface-container-low/50">
+                            <p class="text-sm font-medium text-slate-500" id="pagination-info">Página 1 de 1</p>
+                            <div class="flex gap-2">
+                                <button id="btn-prev-page" class="px-3 py-1 text-sm border border-slate-200 bg-white rounded text-slate-500 hover:bg-slate-50 disabled:opacity-50 transition-colors">Anterior</button>
+                                <button id="btn-next-page" class="px-3 py-1 text-sm border border-transparent bg-primary text-white rounded hover:bg-primary-container disabled:opacity-50 transition-colors">Siguiente</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ==== VENTAS (PUNTO DE VENTA) ==== -->
+            <div id="app-ventas" class="p-8 w-full hidden flex-row gap-8 pb-12 overflow-hidden" style="height: calc(100vh - 64px);">
+                <!-- Grid de productos -->
+                <section class="flex-1 overflow-y-auto custom-scrollbar pr-4">
+                    <div class="mb-6 flex justify-between items-center">
+                        <h2 class="text-2xl font-headline font-extrabold text-teal-900">Productos Frecuentes</h2>
+                    </div>
+                    <div class="grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 pb-8" id="frequent-products-grid">
+                        <!-- Tarjetas dinámicas -->
+                    </div>
+                </section>
+                
+                <!-- Carrito de compras lateral -->
+                <aside class="w-[400px] h-full bg-surface-container-lowest rounded-3xl p-6 flex flex-col shadow-sm border border-slate-100">
+                    <div class="flex items-center justify-between mb-6">
+                        <h3 class="text-xl font-headline font-extrabold text-teal-900">Venta Actual</h3>
+                    </div>
+                    
+                    <div id="cart-items" class="flex-1 space-y-4 overflow-y-auto custom-scrollbar border-b border-slate-100 pb-4">
+                        <!-- Elementos dinámicos del carrito -->
+                    </div>
+                    
+                    <div class="pt-4 space-y-4">
+                        <div class="flex justify-between font-bold text-lg">
+                            <span>Total a Pagar</span>
+                            <span id="cart-total" class="text-primary font-headline">S/. 0.00</span>
+                        </div>
+                        <form id="form-sale">
+                            <button type="submit" class="w-full py-4 bg-primary text-white rounded-full font-bold flex items-center justify-center gap-2 shadow-lg hover:bg-primary-container transition-colors">
+                                Finalizar Venta 
+                                <span class="material-symbols-outlined">check_circle</span>
+                            </button>
+                        </form>
+                    </div>
+                </aside>
+            </div>
+
+            <!-- ==== REPORTES FINANCIEROS ==== -->
+            <div id="app-reportes" class="p-8 w-full hidden overflow-y-auto custom-scrollbar">
+                <div class="max-w-7xl mx-auto space-y-8">
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <span class="text-xs font-bold uppercase text-secondary">Procesamiento Analítico</span>
+                            <h2 class="text-4xl font-extrabold text-on-surface font-headline">Análisis del Negocio</h2>
+                        </div>
+                        <button onclick="cargarReportes()" class="bg-primary text-white font-bold px-6 py-2 rounded-full text-xs flex gap-2 items-center hover:bg-primary-container transition-colors">
+                            <span class="material-symbols-outlined text-sm">refresh</span> Recalcular
+                        </button>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <!-- Total Ventas -->
+                        <div class="bg-surface-container-lowest p-8 rounded-xl relative overflow-hidden group shadow-sm transition-all">
+                            <div class="flex justify-between items-start mb-6">
+                                <div class="w-12 h-12 bg-primary-container/10 rounded-xl flex items-center justify-center text-primary-container">
+                                    <span class="material-symbols-outlined">trending_up</span>
+                                </div>
+                            </div>
+                            <h3 class="font-body text-slate-500 mb-2">Suma Total de Ventas</h3>
+                            <span id="rep-ventas-totales" class="font-headline font-extrabold text-5xl text-teal-900 tracking-tight">S/. 0.00</span>
+                            <span id="rep-cantidad-ventas" class="block text-xs text-slate-400 mt-2">Transacciones totales: 0</span>
+                        </div>
+                        <!-- Valor total inventario -->
+                        <div class="bg-surface-container-lowest p-8 rounded-xl relative overflow-hidden group shadow-sm transition-all">
+                            <div class="flex justify-between items-start mb-6">
+                                <div class="w-12 h-12 bg-tertiary-container/10 rounded-xl flex items-center justify-center text-tertiary-container">
+                                    <span class="material-symbols-outlined">payments</span>
+                                </div>
+                            </div>
+                            <h3 class="font-body text-slate-500 mb-2">Valor Total del Inventario</h3>
+                            <span id="rep-valor-inventario" class="font-headline font-extrabold text-5xl text-on-surface tracking-tight">S/. 0.00</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Desglose de Ventas por Categoría -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 pt-6">
+                        <div class="space-y-6">
+                            <h3 class="text-2xl font-bold text-teal-900 font-headline">Ventas por Categoría de Producto</h3>
+                            <div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden p-6">
+                                <div id="rep-ventas-categorias-container" class="space-y-4">
+                                    <!-- Dinámico -->
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Productos críticos -->
+                        <div class="space-y-6">
+                            <h3 class="text-2xl font-bold text-teal-900 font-headline">Inventario Crítico</h3>
+                            <div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden p-6">
+                                <ul id="rep-inventario-critico-list" class="divide-y divide-slate-100">
+                                    <!-- Dinámico -->
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ==== PROVEEDORES ==== -->
+            <div id="app-proveedores" class="p-8 w-full hidden overflow-y-auto custom-scrollbar">
+                <div class="max-w-7xl mx-auto space-y-8">
+                    <div>
+                        <span class="text-xs font-bold uppercase text-secondary">Integración con Proveedores</span>
+                        <h2 class="text-4xl font-extrabold text-teal-950 font-headline mb-2">Órdenes de Recepción y Recomendaciones</h2>
+                        <p class="text-slate-500 font-body text-sm">Registra órdenes para añadir stock con recomendaciones inteligentes.</p>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                        <!-- Listado de proveedores -->
+                        <div class="lg:col-span-1 space-y-6">
+                            <h3 class="text-xl font-bold text-teal-900 font-headline">Calificación de Proveedores</h3>
+                            <div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden p-4">
+                                <div id="proveedores-list-container" class="space-y-4">
+                                    <!-- Dinámico -->
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Formulario de entrada -->
+                        <div class="lg:col-span-2 bg-surface-container-lowest rounded-xl p-8 shadow-sm">
+                            <h3 class="text-xl font-bold text-teal-900 font-headline mb-6">Registrar Envío de Proveedor</h3>
+                            <form id="form-proveedores" class="space-y-6">
+                                <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-4">
+                                    <div>
+                                        <p class="text-sm font-semibold text-slate-600">Registra una orden de compra para un proveedor existente o nuevo.</p>
+                                    </div>
+                                    <button type="button" onclick="openModal('modal-add-supplier')" class="inline-flex items-center gap-2 bg-primary text-white px-5 py-3 rounded-full text-sm font-bold hover:bg-primary-container transition-colors shadow-sm">
+                                        <span class="material-symbols-outlined">add</span> Crear Proveedor
+                                    </button>
+                                </div>
+                                <div class="grid grid-cols-2 gap-6">
+                                    <div>
+                                        <label class="block text-xs font-bold text-slate-400 uppercase mb-2">Proveedor</label>
+                                        <select id="provider-name" class="w-full bg-surface border border-slate-200 rounded-lg px-4 py-3 focus:ring-2 focus:ring-teal-500/20" required>
+                                            <!-- Dinámico -->
+                                        </select>
+                                    </div>
+                                    <div>
+                                        <label class="block text-xs font-bold text-slate-400 uppercase mb-2">Fecha de Recepción</label>
+                                        <input id="provider-date" class="w-full bg-surface border border-slate-200 rounded-lg px-4 py-3 focus:ring-2 focus:ring-teal-500/20" type="date" required/>
+                                    </div>
+                                </div>
+                                <div class="p-6 bg-surface-container-low rounded-xl">
+                                    <h5 class="text-sm font-bold text-teal-900 mb-4 flex items-center gap-2"><span class="material-symbols-outlined text-sm">list</span> Detalle de Artículos Recibidos</h5>
+                                    <div class="grid grid-cols-12 gap-4">
+                                        <div class="col-span-6">
+                                            <label class="block text-[10px] font-bold text-slate-400 uppercase">Nombre del Producto</label>
+                                            <input list="proveedores-products" id="provider-product" class="w-full bg-white rounded-lg px-3 py-2 text-sm mt-1 border-none focus:ring-1" placeholder="Ej. Inca Cola..." />
+                                            <datalist id="proveedores-products"></datalist>
+                                        </div>
+                                        <div class="col-span-3">
+                                            <label class="block text-[10px] font-bold text-slate-400 uppercase">Cantidad</label>
+                                            <input id="provider-qty" class="w-full bg-white rounded-lg px-3 py-2 text-sm mt-1 border-none" type="number" min="1"/>
+                                        </div>
+                                        <div class="col-span-3">
+                                            <label class="block text-[10px] font-bold text-slate-400 uppercase">Costo Unitario (S/.)</label>
+                                            <input id="provider-cost" class="w-full bg-white rounded-lg px-3 py-2 text-sm mt-1 border-none" type="number" step="0.1"/>
+                                        </div>
+                                    </div>
+                                    <button type="button" onclick="addProviderProduct()" class="mt-4 flex items-center gap-2 text-primary font-bold text-xs hover:text-primary-container transition-colors">
+                                        <span class="material-symbols-outlined text-sm">add_circle</span> AGREGAR PRODUCTO A LA ORDEN
+                                    </button>
+                                    <div id="provider-added-products" class="mt-6 space-y-2">
+                                        <!-- Items dinámicos -->
+                                    </div>
+                                </div>
+                                <div class="flex items-center justify-between pt-4 border-t border-slate-100">
+                                    <div>
+                                        <p class="text-xs text-slate-400 font-semibold uppercase">Costo Total Orden</p>
+                                        <p id="provider-total-cost" class="text-2xl font-black text-primary font-headline">S/. 0.00</p>
+                                    </div>
+                                    <button type="submit" class="bg-primary text-white font-bold px-10 py-3 rounded-full flex items-center gap-3 shadow-lg hover:bg-primary-container transition-colors">
+                                        <span class="material-symbols-outlined">save</span> Registrar Recepción
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+    </section>
+
+    <!-- ==================== MODALES GLOBALES ==================== -->
+
+    <!-- AÑADIR PROVEEDOR NUEVO -->
+    <div id="modal-add-supplier" class="modal-overlay hidden fixed inset-0 z-[60] flex items-center justify-center bg-on-background/40 transition-all">
+        <div class="bg-surface-container-lowest w-full max-w-lg rounded-xl shadow-2xl overflow-hidden pointer-events-auto">
+            <div class="p-6 bg-primary text-white flex justify-between items-center">
+                <h2 class="text-xl font-bold font-headline">Crear Nuevo Proveedor</h2>
+                <button type="button" onclick="closeModal('modal-add-supplier')" class="text-white/80 hover:text-white">
+                    <span class="material-symbols-outlined">close</span>
+                </button>
+            </div>
+            <form id="form-add-supplier" class="p-8 space-y-6">
+                <div class="grid grid-cols-1 gap-6">
+                    <div>
+                        <label class="block text-xs font-bold text-outline uppercase mb-2">Nombre del Proveedor</label>
+                        <input id="add-supplier-name" class="w-full bg-surface-container-low border-none rounded-xl px-4 py-3 focus:ring-2 focus:ring-primary/20" placeholder="Ej: Distribuidora Norte" type="text" required/>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-outline uppercase mb-2">Categoría de Productos</label>
+                        <select id="add-supplier-category" class="w-full bg-surface-container-low border-none rounded-xl px-4 py-3 focus:ring-2 focus:ring-primary/20" required>
+                            <option value="Abarrotes">Abarrotes</option>
+                            <option value="Bebidas">Bebidas</option>
+                            <option value="Lacteos">Lácteos y Huevos</option>
+                            <option value="Bebidas alcoholicas">Bebidas Alcohólicas</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-xs font-bold text-outline uppercase mb-2">Rating Inicial</label>
+                        <input id="add-supplier-rating" class="w-full bg-surface-container-low border-none rounded-xl px-4 py-3 focus:ring-2 focus:ring-primary/20" type="number" step="0.1" min="0" max="5" value="0" />
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-outline uppercase mb-2">Gasto Inicial (S/.)</label>
+                        <input id="add-supplier-gasto" class="w-full bg-surface-container-low border-none rounded-xl px-4 py-3 focus:ring-2 focus:ring-primary/20" type="number" step="0.1" min="0" value="0" />
+                    </div>
+                </div>
+                <div class="pt-4 flex gap-4">
+                    <button type="button" onclick="closeModal('modal-add-supplier')" class="flex-1 px-6 py-3 rounded-full font-bold bg-surface-container-low text-on-surface-variant hover:bg-surface-variant transition-colors">Cancelar</button>
+                    <button type="submit" class="flex-1 px-6 py-3 rounded-full font-bold bg-primary text-white hover:bg-primary-container transition-colors shadow-lg">Guardar Proveedor</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- AÑADIR PRODUCTO NUEVO -->
+    <div id="modal-add-product" class="modal-overlay hidden fixed inset-0 z-[60] flex items-center justify-center bg-on-background/40 transition-all">
+        <div class="bg-surface-container-lowest w-full max-w-lg rounded-xl shadow-2xl overflow-hidden pointer-events-auto">
+            <div class="p-6 bg-primary text-white flex justify-between items-center">
+                <h2 class="text-xl font-bold font-headline">Añadir Nuevo Producto</h2>
+                <button type="button" onclick="closeModal('modal-add-product')" class="text-white/80 hover:text-white">
+                    <span class="material-symbols-outlined">close</span>
+                </button>
+            </div>
+            <form id="form-add-product" class="p-8 space-y-6">
+                <div class="grid grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-xs font-bold text-outline uppercase mb-2">Nombre del Producto</label>
+                        <input id="add-product-name" class="w-full bg-surface-container-low border-none rounded-xl px-4 py-3 focus:ring-2 focus:ring-primary/20" placeholder="Ej: Inca Cola" type="text" required/>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-outline uppercase mb-2">Tamaño / Presentación</label>
+                        <input id="add-product-size" class="w-full bg-surface-container-low border-none rounded-xl px-4 py-3 focus:ring-2 focus:ring-primary/20" placeholder="Ej: 3 litros" type="text" required/>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-xs font-bold text-outline uppercase mb-2">Precio (S/.)</label>
+                        <input id="add-product-price" class="w-full bg-surface-container-low border-none rounded-xl px-4 py-3 focus:ring-2 focus:ring-primary/20" placeholder="0.00" type="number" step="0.05" required/>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-outline uppercase mb-2">Stock Inicial</label>
+                        <input id="add-product-stock" class="w-full bg-surface-container-low border-none rounded-xl px-4 py-3 focus:ring-2 focus:ring-primary/20" placeholder="0" type="number" required/>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-xs font-bold text-outline uppercase mb-2">Categoría</label>
+                        <select id="add-product-category" class="w-full bg-surface-container-low border-none rounded-xl px-4 py-3 focus:ring-2 focus:ring-primary/20">
+                            <option value="Bebidas">Bebidas</option>
+                            <option value="Lacteos">Lácteos y Huevos</option>
+                            <option value="Bebidas alcoholicas">Bebidas Alcohólicas</option>
+                            <option value="Abarrotes">Abarrotes Generales</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-outline uppercase mb-2">Fecha Vencimiento</label>
+                        <input id="add-product-date" class="w-full bg-surface-container-low border-none rounded-xl px-4 py-3 focus:ring-2 focus:ring-primary/20" type="date" required/>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 gap-6">
+                    <div>
+                        <label class="block text-xs font-bold text-outline uppercase mb-2">Envase / Tipo de Retorno</label>
+                        <input id="add-product-type" class="w-full bg-surface-container-low border-none rounded-xl px-4 py-3 focus:ring-2 focus:ring-primary/20" placeholder="Ej: retornable, no retornable, vidrio retornable..." type="text"/>
+                    </div>
+                </div>
+                <div class="pt-4 flex gap-4">
+                    <button type="button" onclick="closeModal('modal-add-product')" class="flex-1 px-6 py-3 rounded-full font-bold bg-surface-container-low text-on-surface-variant hover:bg-surface-variant transition-colors">Cancelar</button>
+                    <button type="submit" class="flex-1 px-6 py-3 rounded-full font-bold bg-primary text-white hover:bg-primary-container transition-colors shadow-lg">Guardar en Inventario</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- EDITAR PRODUCTO -->
+    <div id="modal-edit-product" class="modal-overlay hidden fixed inset-0 z-[60] flex items-center justify-center p-6 bg-on-background/40">
+        <div class="bg-surface-container-lowest w-full max-w-lg rounded-xl shadow-2xl overflow-hidden pointer-events-auto">
+            <div class="p-6 bg-primary text-white flex justify-between items-center">
+                <h3 class="text-xl font-bold font-headline">Editar Producto</h3>
+                <button type="button" onclick="closeModal('modal-edit-product')" class="text-white/80 hover:text-white">
+                    <span class="material-symbols-outlined">close</span>
+                </button>
+            </div>
+            <form id="form-edit-product" class="p-8 space-y-6">
+                <div class="grid grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-xs font-bold text-outline uppercase mb-2">Nombre del Producto</label>
+                        <input id="edit-product-name" class="w-full bg-surface-container-low border-none rounded-xl px-4 py-3 focus:ring-2 focus:ring-primary/20" type="text" required/>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-outline uppercase mb-2">Tamaño / Presentación</label>
+                        <input id="edit-product-size" class="w-full bg-surface-container-low border-none rounded-xl px-4 py-3 focus:ring-2 focus:ring-primary/20" type="text" required/>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-xs font-bold text-outline uppercase mb-2">Precio (S/.)</label>
+                        <input id="edit-product-price" class="w-full bg-surface-container-low border-none rounded-xl px-4 py-3 focus:ring-2 focus:ring-primary/20" type="number" step="0.05" required/>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-outline uppercase mb-2">Stock Disponible</label>
+                        <input id="edit-product-stock" class="w-full bg-surface-container-low border-none rounded-xl px-4 py-3 focus:ring-2 focus:ring-primary/20" type="number" required/>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-xs font-bold text-outline uppercase mb-2">Categoría</label>
+                        <select id="edit-product-category" class="w-full bg-surface-container-low border-none rounded-xl px-4 py-3 focus:ring-2 focus:ring-primary/20">
+                            <option value="Bebidas">Bebidas</option>
+                            <option value="Lacteos">Lácteos y Huevos</option>
+                            <option value="Bebidas alcoholicas">Bebidas Alcohólicas</option>
+                            <option value="Abarrotes">Abarrotes Generales</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-outline uppercase mb-2">Fecha Vencimiento</label>
+                        <input id="edit-product-date" class="w-full bg-surface-container-low border-none rounded-xl px-4 py-3 focus:ring-2 focus:ring-primary/20" type="date" required/>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 gap-6">
+                    <div>
+                        <label class="block text-xs font-bold text-outline uppercase mb-2">Envase / Tipo de Retorno</label>
+                        <input id="edit-product-type" class="w-full bg-surface-container-low border-none rounded-xl px-4 py-3 focus:ring-2 focus:ring-primary/20" placeholder="Ej: retornable, no retornable..." type="text"/>
+                    </div>
+                </div>
+                <div class="pt-4 flex gap-4">
+                    <button type="button" onclick="closeModal('modal-edit-product')" class="flex-1 px-6 py-3 rounded-full font-bold bg-surface-container-low text-on-surface-variant hover:bg-surface-variant transition-colors">Cancelar</button>
+                    <button type="submit" class="flex-1 px-6 py-3 rounded-full font-bold bg-primary text-white hover:bg-primary-container transition-colors shadow-lg">Guardar Cambios</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- NOTIFICACIONES LOGS -->
+    <div id="modal-notifications" class="modal-overlay hidden fixed inset-0 z-50 flex items-start justify-end p-6 md:p-12 pointer-events-none bg-transparent">
+        <div class="w-full max-w-sm bg-surface-container-lowest rounded-[1.5rem] shadow-2xl pointer-events-auto overflow-hidden border border-slate-200">
+            <div class="px-6 py-4 flex justify-between items-center border-b border-outline-variant/10">
+                <h2 class="font-headline font-bold text-lg text-primary">Notificaciones del Motor Lógico</h2>
+                <button type="button" onclick="closeModal('modal-notifications')" class="p-2 hover:bg-surface-container-low rounded-full transition-colors">
+                    <span class="material-symbols-outlined text-outline">close</span>
+                </button>
+            </div>
+            <div id="notifications-container" class="py-2 max-h-[300px] overflow-y-auto custom-scrollbar">
+                <!-- Se poblará con alertas de stock crítico y vencidos -->
+            </div>
+        </div>
+    </div>
+    
+    <script src="js/app.js"></script>
+</body>
+</html>

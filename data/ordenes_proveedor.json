@@ -1,0 +1,254 @@
+[
+  {
+    "id": 1783900465472,
+    "proveedor": "Golosinas Ari",
+    "proveedor_id": 1783900465472,
+    "fecha_recepcion": "2026-07-13",
+    "costo_total": 25.0,
+    "archivado": false,
+    "productos": [
+      {
+        "id": 1783900465472,
+        "producto": "Cuate",
+        "producto_id": 1783900465477,
+        "cantidad_recibida": 5,
+        "fecha_vencimiento_lote": "",
+        "costo_total": 25.0
+      }
+    ]
+  },
+  {
+    "id": 1783900678630,
+    "proveedor": "Backus",
+    "proveedor_id": 1783900678630,
+    "fecha_recepcion": "2026-07-12",
+    "costo_total": 110.0,
+    "archivado": false,
+    "productos": [
+      {
+        "id": 1783900678630,
+        "producto": "Cerveza pilsen",
+        "producto_id": 1783900628037,
+        "cantidad_recibida": 11,
+        "fecha_vencimiento_lote": "",
+        "costo_total": 110.0
+      }
+    ]
+  },
+  {
+    "id": 1783901057530,
+    "proveedor": "Backus",
+    "proveedor_id": 1783900678630,
+    "fecha_recepcion": "2026-07-13",
+    "costo_total": 143.0,
+    "archivado": false,
+    "productos": [
+      {
+        "id": 1783901057530,
+        "producto": "Cerveza pilsen",
+        "producto_id": 1783900628037,
+        "cantidad_recibida": 13,
+        "fecha_vencimiento_lote": "",
+        "costo_total": 143.0
+      }
+    ]
+  },
+  {
+    "id": 1783901542119,
+    "proveedor": "Backus",
+    "proveedor_id": 1783900678630,
+    "fecha_recepcion": "2026-07-12",
+    "costo_total": 4.0,
+    "archivado": false,
+    "productos": [
+      {
+        "id": 1783901542119,
+        "producto": "Cerveza pilsen",
+        "producto_id": 1783900628037,
+        "cantidad_recibida": 2,
+        "fecha_vencimiento_lote": "",
+        "costo_total": 4.0
+      }
+    ]
+  },
+  {
+    "id": 1783901564603,
+    "proveedor": "Golosinas Ari",
+    "proveedor_id": 1783900465472,
+    "fecha_recepcion": "2026-07-12",
+    "costo_total": 4.0,
+    "archivado": false,
+    "productos": [
+      {
+        "id": 1783901564603,
+        "producto": "Cuate",
+        "producto_id": 1783900465477,
+        "cantidad_recibida": 2,
+        "fecha_vencimiento_lote": "",
+        "costo_total": 4.0
+      }
+    ]
+  },
+  {
+    "id": 1783901606838,
+    "proveedor": "Golosinas Ari",
+    "proveedor_id": 1783900465472,
+    "fecha_recepcion": "2026-07-13",
+    "costo_total": 50.0,
+    "archivado": false,
+    "productos": [
+      {
+        "id": 1783901606838,
+        "producto": "Ajinomen",
+        "producto_id": 1783901606843,
+        "cantidad_recibida": 5,
+        "fecha_vencimiento_lote": "",
+        "costo_total": 50.0
+      }
+    ]
+  },
+  {
+    "id": 1783901639647,
+    "proveedor": "Golosinas Ari",
+    "proveedor_id": 1783900465472,
+    "fecha_recepcion": "2026-07-13",
+    "costo_total": 10.0,
+    "archivado": false,
+    "productos": [
+      {
+        "id": 1783901639647,
+        "producto": "Cuate",
+        "producto_id": 1783900465477,
+        "cantidad_recibida": 2,
+        "fecha_vencimiento_lote": "",
+        "costo_total": 10.0
+      }
+    ]
+  },
+  {
+    "id": 1783901703137,
+    "proveedor": "Golosinas Ari",
+    "proveedor_id": 1783900465472,
+    "fecha_recepcion": "2026-07-13",
+    "costo_total": 11.0,
+    "archivado": false,
+    "productos": [
+      {
+        "id": 1783901703137,
+        "producto": "Cuate picante",
+        "producto_id": 1783901679040,
+        "cantidad_recibida": 11,
+        "fecha_vencimiento_lote": "",
+        "costo_total": 11.0
+      }
+    ]
+  },
+  {
+    "id": 1783902334174,
+    "proveedor": "Golosinas Ari",
+    "proveedor_id": 1783900465472,
+    "fecha_recepcion": "2026-07-13",
+    "costo_total": 154.0,
+    "archivado": false,
+    "productos": [
+      {
+        "id": 1783902334174,
+        "producto": "Inka Cola",
+        "producto_id": 1783902294156,
+        "cantidad_recibida": 11,
+        "fecha_vencimiento_lote": "",
+        "costo_total": 154.0
+      }
+    ]
+  },
+  {
+    "id": 1783902681524,
+    "proveedor": "Golosinas Ari",
+    "proveedor_id": 1783900465472,
+    "fecha_recepcion": "2026-07-13",
+    "costo_total": 40.0,
+    "archivado": false,
+    "productos": [
+      {
+        "id": 1783902681524,
+        "producto": "Ajinomen",
+        "producto_id": 1783901606843,
+        "cantidad_recibida": 20,
+        "fecha_vencimiento_lote": "",
+        "costo_total": 40.0
+      }
+    ]
+  },
+  {
+    "id": 1783903005522,
+    "proveedor": "Golosinas Ari",
+    "proveedor_id": 1783900465472,
+    "fecha_recepcion": "2026-07-13",
+    "costo_total": 40.0,
+    "archivado": false,
+    "productos": [
+      {
+        "id": 1783903005522,
+        "producto": "Ajinomen",
+        "producto_id": 1783805860039,
+        "cantidad_recibida": 20,
+        "fecha_vencimiento_lote": "",
+        "costo_total": 40.0
+      }
+    ]
+  },
+  {
+    "id": 1783903057646,
+    "proveedor": "Golosinas Ari",
+    "proveedor_id": 1783900465472,
+    "fecha_recepcion": "2026-07-13",
+    "costo_total": 46.0,
+    "archivado": false,
+    "productos": [
+      {
+        "id": 1783903057646,
+        "producto": "chisito",
+        "producto_id": 1783352971250,
+        "cantidad_recibida": 23,
+        "fecha_vencimiento_lote": "",
+        "costo_total": 46.0
+      }
+    ]
+  },
+  {
+    "id": 1783913080944,
+    "proveedor": "Golosinas Ari",
+    "proveedor_id": 1783900465472,
+    "fecha_recepcion": "2026-07-12",
+    "costo_total": 150.0,
+    "archivado": false,
+    "productos": [
+      {
+        "id": 1783913080944,
+        "producto": "Cuate picante",
+        "producto_id": 1783901679040,
+        "cantidad_recibida": 10,
+        "fecha_vencimiento_lote": "",
+        "costo_total": 150.0
+      }
+    ]
+  },
+  {
+    "id": 1783913117811,
+    "proveedor": "Test Proveedor",
+    "proveedor_id": 1783037358654,
+    "fecha_recepcion": "2026-07-12",
+    "costo_total": 150.0,
+    "archivado": false,
+    "productos": [
+      {
+        "id": 1783913117811,
+        "producto": "chisito",
+        "producto_id": 1783352971250,
+        "cantidad_recibida": 10,
+        "fecha_vencimiento_lote": "",
+        "costo_total": 150.0
+      }
+    ]
+  }
+]

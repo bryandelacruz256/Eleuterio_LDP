@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "nombre": "Bebidas",
+    "nombre_norm": "bebidas",
+    "activo": true
+  },
+  {
+    "id": 2,
+    "nombre": "Lacteos",
+    "nombre_norm": "lacteos",
+    "activo": true
+  },
+  {
+    "id": 3,
+    "nombre": "Bebidas alcoholicas",
+    "nombre_norm": "bebidas alcoholicas",
+    "activo": true
+  },
+  {
+    "id": 4,
+    "nombre": "Abarrotes",
+    "nombre_norm": "abarrotes",
+    "activo": true
+  }
+]

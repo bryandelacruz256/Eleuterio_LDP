@@ -1,0 +1,10 @@
+{
+  "valor_total_inventario": 402.0,
+  "ventas_totales_dia": 18.35,
+  "cantidad_ventas": 5,
+  "productos_bajo_stock": [],
+  "ventas_por_categoria": {
+    "Abarrotes": 12.35,
+    "Bebidas alcoholicas": 6.0
+  }
+}

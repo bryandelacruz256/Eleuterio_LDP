@@ -1,0 +1,7 @@
+{
+  "valor_total_inventario": 0,
+  "ventas_totales_dia": 0,
+  "cantidad_ventas": 0,
+  "productos_bajo_stock": [],
+  "ventas_por_categoria": {}
+}

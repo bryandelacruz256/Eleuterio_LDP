@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "name": "Distribuidora Laive",
+    "category": "Lacteos",
+    "gasto": 8450.0,
+    "rating": 4.8
+  },
+  {
+    "id": 2,
+    "name": "Alicorp S.A.A.",
+    "category": "Abarrotes",
+    "gasto": 12200.5,
+    "rating": 4.6
+  },
+  {
+    "id": 3,
+    "name": "Backus & Johnston",
+    "category": "Bebidas alcoholicas",
+    "gasto": 5490.15,
+    "rating": 4.7
+  },
+  {
+    "id": 4,
+    "name": "Embotelladora Lindley",
+    "category": "Bebidas",
+    "gasto": 3200.0,
+    "rating": 4.9
+  },
+  {
+    "id": 5,
+    "name": "Distribuidora Gloria",
+    "category": "Lacteos",
+    "gasto": 4500.0,
+    "rating": 4.2
+  },
+  {
+    "id": 1783037358654,
+    "name": "Test Proveedor",
+    "category": "Bebidas",
+    "gasto": 10.0,
+    "rating": 4.5
+  },
+  {
+    "id": 1783038704866,
+    "name": "Golosinas Ari",
+    "category": "Abarrotes",
+    "gasto": 0.0,
+    "rating": 1.0
+  }
+]

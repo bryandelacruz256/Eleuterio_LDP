@@ -1,0 +1,5 @@
+# No se requieren dependencias de terceros para ejecutar el servidor.
+# El sistema funciona al 100% con la biblioteca estándar de Python (http.server, json, etc.).
+# Para conectar opcionalmente a Supabase y leer/escribir datos remotos:
+python-dotenv
+supabase

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1783354705167",
+    "fecha": "2026-07-06",
+    "productos": [
+      {
+        "id": 1783353016332,
+        "qty": 1,
+        "name": "Coca cola",
+        "price": 4.5,
+        "descuento_aplicado": 10.0
+      }
+    ],
+    "total": 4.5,
+    "metadata": null,
+    "created_at": "2026-07-06T16:18:13.212698+00:00"
+  },
+  {
+    "id": "1783354903708",
+    "fecha": "2026-07-06",
+    "productos": [
+      {
+        "id": 1783352971250,
+        "qty": 1,
+        "name": "chisito",
+        "price": 0.85,
+        "descuento_aplicado": 15.0
+      }
+    ],
+    "total": 0.85,
+    "metadata": null,
+    "created_at": "2026-07-06T16:21:31.821189+00:00"
+  },
+  {
+    "id": "1783903026035",
+    "fecha": "2026-07-12",
+    "productos": [
+      {
+        "id": 1783900628037,
+        "qty": 1,
+        "name": "Cerveza pilsen",
+        "price": 6.0,
+        "descuento_aplicado": 0.0
+      }
+    ],
+    "total": 6.0,
+    "metadata": null,
+    "created_at": "2026-07-13T00:36:55.269565+00:00"
+  },
+  {
+    "id": "1783903036142",
+    "fecha": "2026-07-12",
+    "productos": [
+      {
+        "id": 1783805860039,
+        "qty": 2,
+        "name": "Ajinomen",
+        "price": 2.0,
+        "descuento_aplicado": 0.0
+      }
+    ],
+    "total": 4.0,
+    "metadata": null,
+    "created_at": "2026-07-13T00:37:05.412797+00:00"
+  },
+  {
+    "id": "1783913135270",
+    "fecha": "2026-07-12",
+    "productos": [
+      {
+        "id": 1783352971250,
+        "qty": 3,
+        "name": "chisito",
+        "price": 1.0,
+        "descuento_aplicado": 0.0
+      }
+    ],
+    "total": 3.0,
+    "metadata": null,
+    "created_at": "2026-07-13T03:25:34.185932+00:00"
+  }
+]
